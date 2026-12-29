@@ -23,7 +23,7 @@ const (
 // Exemplar report produced:
 //
 //	{
-//	  "k8sv": "linux/amd64",
+//	  "k8s_arch": "linux/amd64",
 //	  "k8sv": "v1.24.1-gke.1400",
 //	  "k8sv_semver": "v1.24.1",
 //	  "k8s_provider": "GKE"

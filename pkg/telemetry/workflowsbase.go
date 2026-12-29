@@ -10,7 +10,7 @@ const (
 )
 
 // NewStateWorkflow creates a new 'state' workflow, based
-// on a predefined set of providers that will deliver telemetry date about the
+// on a predefined set of providers that will deliver telemetry data about the
 // state of the system.
 func NewStateWorkflow() (Workflow, error) {
 	uptimeProvider, err := provider.NewUptimeProvider("uptime")

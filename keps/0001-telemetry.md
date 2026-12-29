@@ -163,7 +163,7 @@ Once a `Workflow` has been compiled from the `Catalog` and comprised of `Jobs`
 and the `Workflow` has been run, the result is a `Report` object which will be
 shipped to the backend (e.g. Splunk).
 
-Each individual `Job` in a `Workflow` reports it's data as JSON data where the
+Each individual `Job` in a `Workflow` reports its data as JSON data where the
 key for its data is its unique name, e.g.:
 
 ```json
@@ -258,7 +258,7 @@ it also appears to raise some potential security and anonymity concerns. Given
 that we very strongly want to maintain anonymity and keep the data we collect
 as high level as possible we decided that we would hold off on collecting
 information about plugins (beyond just a count) so that we could later
-reconsider this and perhas create a KEP just for plugin telemetry and make sure
+reconsider this and perhaps create a KEP just for plugin telemetry and make sure
 we define very clear and protective boundaries around what we collect there.
 
 ### OpenTelemetry

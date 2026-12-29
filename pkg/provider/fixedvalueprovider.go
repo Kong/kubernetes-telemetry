@@ -25,7 +25,7 @@ func NewFixedValueProvider(name string, data types.ProviderReport) (Provider, er
 	}, nil
 }
 
-// Provide provides the configure, fixed value report.
+// Provide provides the configured, fixed value report.
 func (p *fixedValue) Provide(ctx context.Context) (types.ProviderReport, error) {
 	return p.data, nil
 }

@@ -164,7 +164,7 @@ func (d *Detector) DetectRunUnder(ctx context.Context) (meshRunUnderResults, err
 		// detect if pod has a sidecar.
 		runUnderResults[meshKind].SidecarContainerInjected = isPodSidecarInjected(meshKind, pod)
 
-		// detect if pod has a init container.
+		// detect if pod has an init container.
 		runUnderResults[meshKind].InitContainerInjected = isPodInitContainerInjected(meshKind, pod)
 	}
 
@@ -200,7 +200,7 @@ func (m meshRunUnderResults) ToProviderReport() types.ProviderReport {
 	if len(signals) == 0 {
 		return nil
 	}
-	// sort the signals to produce a constistent output.
+	// sort the signals to produce a consistent output.
 	sort.Strings(signals)
 	value := strings.Join(signals, ",")
 	return types.ProviderReport{
