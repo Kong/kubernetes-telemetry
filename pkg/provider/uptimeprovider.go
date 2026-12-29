@@ -8,7 +8,7 @@ import (
 )
 
 const (
-	// UptimeKey is the report key that under which one can find uptime.
+	// UptimeKey is the report key under which one can find uptime.
 	UptimeKey = types.ProviderReportKey("uptime")
 )
 

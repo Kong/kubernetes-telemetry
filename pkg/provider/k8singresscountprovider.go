@@ -16,7 +16,7 @@ const (
 )
 
 // NewK8sIngressCountProvider creates telemetry data provider that will query the
-// configured k8s cluster - using the provided client - to get a pod count from
+// configured k8s cluster - using the provided client - to get an ingress count from
 // the cluster.
 func NewK8sIngressCountProvider(name string, m metadata.Interface) (Provider, error) {
 	gvr := schema.GroupVersionResource{

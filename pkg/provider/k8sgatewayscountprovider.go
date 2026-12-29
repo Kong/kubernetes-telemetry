@@ -9,10 +9,10 @@ import (
 )
 
 const (
-	// GatewayCountKey is report key under which the number of pods in the cluster
+	// GatewayCountKey is report key under which the number of gateways in the cluster
 	// will be provided.
 	GatewayCountKey = types.ProviderReportKey("k8s_gateways_count")
-	// GatewayCountKind represents the pod count provider kind.
+	// GatewayCountKind represents the gateway count provider kind.
 	GatewayCountKind = Kind(GatewayCountKey)
 )
 

@@ -8,7 +8,7 @@ import (
 )
 
 const (
-	// HostnameKey is the report key that under which one can find hostname.
+	// HostnameKey is the report key under which one can find hostname.
 	HostnameKey = types.ProviderReportKey("hn")
 )
 

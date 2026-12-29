@@ -10,7 +10,7 @@ type logForwarder struct {
 	log logr.Logger
 }
 
-// NewLogForwarder creates new logForwarded which uses the provided logger to
+// NewLogForwarder creates new logForwarder which uses the provided logger to
 // print all the received data.
 func NewLogForwarder(log logr.Logger) *logForwarder {
 	return &logForwarder{

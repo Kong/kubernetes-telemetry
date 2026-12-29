@@ -18,7 +18,7 @@ const (
 	ClusterProviderKind = Kind(ClusterProviderKey)
 )
 
-// ClusterProvider identifies a particular clsuter provider like AWS, GKE, Azure etc.
+// ClusterProvider identifies a particular cluster provider like AWS, GKE, Azure etc.
 type ClusterProvider string
 
 const (

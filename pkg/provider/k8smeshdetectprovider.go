@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	// MeshDetectProviderKey is report key under which the mesh detectino info
+	// MeshDetectProviderKey is report key under which the mesh detection info
 	// will be provided.
 	MeshDetectProviderKey = types.ProviderReportKey("mesh_detect")
 	// MeshDetectKind represents the mesh detect provider kind.
@@ -20,7 +20,7 @@ const (
 )
 
 // NewMeshDetectProvider returns a mesh detection provider, which will provide
-// a information about detected meshes in kubernetes cluster.
+// information about detected meshes in kubernetes cluster.
 func NewMeshDetectProvider(name string, cl client.Client, pod, publishService apitypes.NamespacedName) (Provider, error) {
 	d, err := meshdetect.NewDetectorByConfig(cl, pod, publishService)
 	if err != nil {

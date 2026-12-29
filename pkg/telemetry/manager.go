@@ -64,7 +64,7 @@ type manager struct {
 var _ Manager = (*manager)(nil)
 
 // Manager controls and runs workflows which provide telemetry data.
-// This telemetry is then send over to consumers. Owners of consumers are
+// This telemetry is then sent over to consumers. Owners of consumers are
 // responsible that they consume the data in a timely manner.
 //
 // The reports produced by Manager are maps of workflows names - that produced
@@ -182,9 +182,9 @@ func (m *manager) TriggerExecute(ctx context.Context, signal types.Signal) error
 // providers and then sends that telemetry over to consumers.
 //
 // NOTE: for now there is just one period (and hence only one loop) which means
-// that all workflow are executed at the same time.
+// that all workflows are executed at the same time.
 // If there's enough demand in the future this can be done in a way such that each
-// workflow has it's own independent period (and hence an independent timelime).
+// workflow has its own independent period (and hence an independent timeline).
 func (m *manager) workflowsLoop() {
 	ch := make(chan types.Signal)
 	go func() {
@@ -238,7 +238,7 @@ func (m *manager) workflowsLoop() {
 	}
 }
 
-// Execute executes all configures workflows and returns an aggregated report
+// Report executes all configured workflows and returns an aggregated report
 // from all the underlying providers.
 func (m *manager) Report(ctx context.Context) (types.Report, error) {
 	var (

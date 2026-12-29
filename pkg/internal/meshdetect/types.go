@@ -53,7 +53,7 @@ func (s *ServiceDistributionResults) ToProviderReport() types.ProviderReport {
 		}
 
 		if len(signals) > 0 {
-			// sort the signals to produce a constistent output.
+			// sort the signals to produce a consistent output.
 			sort.Strings(signals)
 			value = value + "," + strings.Join(signals, ",")
 		}
